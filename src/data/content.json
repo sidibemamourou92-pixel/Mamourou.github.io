@@ -7,8 +7,8 @@
     "themeParDefaut": "dark",
     "langueParDefaut": "fr",
     "apparence": {
-      "couleurAccent": "#b91c1c",
-      "police": "technique",
+      "couleurAccent": "#334155",
+      "police": "systeme",
       "arrondi": "arrondi",
       "photoAccueil": true
     },
